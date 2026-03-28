@@ -1,0 +1,100 @@
+[
+  {
+    "id": null,
+    "title": "Financial Year 2022-2023",
+    "financialYearData": [
+      {
+        "monthName": "March",
+        "year": 2023,
+        "target": 100,
+        "achieved": 102,
+        "rank": 1,
+        "incentiveAmount": 4200.0,
+        "totalIncentiveAmount": 7200,
+        "consistencyBonusAmount": 3000
+      },
+      {
+        "monthName": "February",
+        "year": 2023,
+        "target": 100,
+        "achieved": 101,
+        "rank": 2,
+        "incentiveAmount": null,
+        "totalIncentiveAmount": 4300,
+        "consistencyBonusAmount": null
+      },
+      {
+        "monthName": "March",
+        "year": 2023,
+        "target": 100,
+        "achieved": 96,
+        "rank": 3,
+        "incentiveAmount": 0.0,
+        "totalIncentiveAmount": 4200,
+        "consistencyBonusAmount": null
+      },
+      {
+        "monthName": "October",
+        "year": 2023,
+        "target": 100,
+        "achieved": 96,
+        "rank": 4,
+        "incentiveAmount": 0.0,
+        "totalIncentiveAmount": null,
+        "consistencyBonusAmount": null
+      },
+      {
+        "monthName": "October",
+        "year": 2023,
+        "target": 100,
+        "achieved": 100,
+        "rank": 16,
+        "incentiveAmount": 0.0,
+        "totalIncentiveAmount": 2400,
+        "consistencyBonusAmount": null
+      },
+      {
+        "monthName": "May",
+        "year": 2023,
+        "target": 100,
+        "achieved": 75,
+        "rank": 16,
+        "incentiveAmount": 0.0,
+        "totalIncentiveAmount": 4000,
+        "consistencyBonusAmount": null
+      }
+    ]
+  },
+  {
+    "id": null,
+    "title": "Financial Year 2023-2024",
+    "financialYearData": [
+      {
+        "monthName": "March",
+        "year": 2024,
+        "target": 104,
+        "achieved": 99,
+        "rank": 12,
+        "incentiveAmount": 0.0,
+        "totalIncentiveAmount": null,
+        "consistencyBonusAmount": null
+      }
+    ]
+  },
+  {
+    "id": null,
+    "title": "Financial Year 2024-2025",
+    "financialYearData": [
+      {
+        "monthName": "February",
+        "year": 2025,
+        "target": 106,
+        "achieved": 103,
+        "rank": 15,
+        "incentiveAmount": 0.0,
+        "totalIncentiveAmount": 0.0,
+        "consistencyBonusAmount": 0.0
+      }
+    ]
+  }
+]

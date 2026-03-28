@@ -1,0 +1,1 @@
+enum SearchTypeEnum {Tickets, ATMid, Bank, Location}

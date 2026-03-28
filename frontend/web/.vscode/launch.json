@@ -1,0 +1,51 @@
+//release , debug , profile
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "DEVELOPMENT",
+            "request": "launch",
+              "program": "lib/main_development.dart",
+            "type": "dart",
+            "args": [
+                "--web-browser-flag",
+                "--disable-web-security",
+                "--web-port=1125"
+            ],
+            "flutterMode": "debug"
+        },
+        {
+            "name": "PRODUCTION",
+            "request": "launch",
+            "program": "lib/main_uat.dart",
+            "type": "dart",
+            "args": [
+                "--dart-define",
+                "FLAVOR=production"
+            ],
+            "flutterMode": "debug"
+        },
+        {
+            "name": "STAGING",
+            "request": "launch",
+            "type": "dart",
+            "args": [
+                "--dart-define",
+                "FLAVOR=staging"
+            ],
+            "flutterMode": "release"
+        },
+        {
+            "name": "UAT",
+            "request": "launch",
+            "program": "lib/main_uat.dart",
+            "type": "dart",
+            "args": [
+                "--web-browser-flag",
+                "--disable-web-security",
+                "--web-port=1125"
+            ],
+            "flutterMode": "debug"
+        }
+    ]
+}

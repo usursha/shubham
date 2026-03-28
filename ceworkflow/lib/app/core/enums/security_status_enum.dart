@@ -1,0 +1,1 @@
+enum SecurityStatusEnum { unknown, secured, notSecured }

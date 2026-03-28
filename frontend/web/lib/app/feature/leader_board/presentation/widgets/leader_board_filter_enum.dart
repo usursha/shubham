@@ -1,0 +1,1 @@
+enum LeaderboardFilterEnum {zone, state, city, none}

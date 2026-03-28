@@ -1,0 +1,7 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="UAT" type="FlutterRunConfigurationType" factoryName="Flutter">
+    <option name="additionalArgs" value="-d chrome --web-browser-flag=&quot;--disable-web-security&quot; --web-browser-flag=&quot;--disable-site-isolation-trials&quot;" />
+    <option name="filePath" value="$PROJECT_DIR$/lib/main_uat.dart" />
+    <method v="2" />
+  </configuration>
+</component>

@@ -1,0 +1,169 @@
+name: ops360
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.2 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+  flutter_dotenv: ^5.1.0
+  shared_preferences: ^2.2.3
+  path_provider: ^2.1.5
+  #  http: ^1.2.1
+  flutter_svg_provider: ^1.0.7
+  google_fonts: ^6.2.1
+  fluttertoast: ^8.2.5
+  another_flushbar: ^1.12.30
+  flutter_riverpod: ^2.5.1
+  responsive_builder: ^0.7.0
+  syncfusion_flutter_gauges: ^27.1.58
+  syncfusion_flutter_charts: ^27.1.58
+  file_picker: ^8.0.3
+  intl: ^0.19.0
+  equatable: 2.0.5
+  json_annotation: ^4.8.1
+  dio: ^5.3.4
+  http: ^1.2.2
+  built_value: ^8.8.0
+#  path_provider: ^2.1.3
+  file_saver: ^0.2.12
+  toggle_switch: ^2.3.0
+  dotted_border: ^2.1.0
+  flutter_bloc: ^8.1.3
+  dartz: ^0.10.1
+  bloc: ^8.1.2
+  get_it: ^7.6.0
+  syncfusion_flutter_datagrid: ^27.1.58
+  flutter_svg: ^2.0.14
+  auto_route: ^10.1.0+1
+  dropdown_button2: ^2.3.9
+  popover: ^0.3.1
+  gap: ^3.0.1
+  cached_network_image: ^3.4.1
+  mockito: ^5.4.1
+  mocktail: ^1.0.4
+  bloc_test: ^9.1.1
+  universal_html: ^2.2.4
+  flutter_typeahead: ^5.2.0
+  connectivity_plus: ^6.1.4
+  pie_chart: ^5.3.2
+  fl_chart: ^0.66.2
+  shimmer_animation: ^2.2.2
+  data_table_2: ^2.6.0
+  sized_context: ^1.0.0+4
+  image: ^4.5.4
+  image_picker: ^1.2.0
+  camera: ^0.11.2
+  syncfusion_flutter_datepicker: ^27.2.2
+  percent_indicator: ^4.2.2
+  flutter_framework:
+    git:
+      url: https://github.hitachi-payments.com/Product/flutter_framework.git
+      ref: flutter_components
+  freezed_annotation: ^3.1.0
+  flutter_html: ^3.0.0
+  collection: ^1.19.0
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^3.0.0
+  retrofit_generator: ^9.3.0
+  build_runner: ^2.4.6
+  json_serializable: ^6.7.1
+  built_value_generator: ^8.8.0
+  auto_route_generator: ^10.0.1
+  freezed: ^3.0.6
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/lottie/
+    - assets/env/
+    - assets/images/
+    - assets/dummy_images/
+    - assets/grade/
+    - assets/logo/
+    - assets/clock_chart/
+    - assets/images/helpfaq/
+
+
+  fonts:
+    - family: Lato
+      fonts:
+        - asset: packages/flutter_framework/fonts/lato-regular.ttf
+          weight: 500
+        - asset: packages/flutter_framework/fonts/lato-light.ttf
+          weight: 300
+        - asset: packages/flutter_framework/fonts/lato-medium.ttf
+          weight: 600
+        - asset: packages/flutter_framework/fonts/lato-semi-bold.ttf
+          weight: 700
+        - asset: packages/flutter_framework/fonts/lato-bold.ttf
+          weight: 800
+        - asset: packages/flutter_framework/fonts/lato-heavy.ttf
+          weight: 900
+        - asset: packages/flutter_framework/fonts/lato-thin.ttf
+          weight: 400
+
+
+    # - images/a_dot_ham.jpeg
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/assets-and-images/#resolution-aware
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/assets-and-images/#from-packages
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/custom-fonts/#from-packages

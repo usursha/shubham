@@ -1,0 +1,40 @@
+[
+  {
+    "designation": "ce",
+    "color": "0xFFFFAA67",
+    "max_count_color": "0xFF10D973",
+    "history": [
+      {
+        "date": "12/03/2025",
+        "count": 10,
+        "users": [
+          {"id": "skldjf", "name": "some name"},
+          {"id": "skldjf", "name": "some name"},
+          {"id": "skldjf", "name": "some name"},
+          {"id": "skldjf", "name": "some name"},
+          {"id": "skldjf", "name": "some name"}
+        ]
+      },
+      {"date": "11/03/2025", "count": 15},
+      {"date": "10/03/2025", "count": 35},
+      {"date": "9/03/2025", "count": 40},
+      {"date": "8/03/2025", "count": 12},
+      {"date": "7/03/2025", "count": 33},
+      {"date": "6/03/2025", "count": 50}
+    ]
+  },
+  {
+    "designation": "cm",
+    "color": "0xFF0A5273",
+    "max_count_color": "0xFF10D973",
+    "history": [
+      {"date": "12/03/2025", "count": 5},
+      {"date": "11/03/2025", "count": 25},
+      {"date": "10/03/2025", "count": 5},
+      {"date": "9/03/2025", "count": 30},
+      {"date": "8/03/2025", "count": 22},
+      {"date": "7/03/2025", "count": 45},
+      {"date": "6/03/2025", "count": 18}
+    ]
+  }
+]

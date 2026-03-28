@@ -1,0 +1,1 @@
+enum RankEnum {first, second, third, other}

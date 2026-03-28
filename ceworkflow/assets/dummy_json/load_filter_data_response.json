@@ -1,0 +1,46 @@
+{
+  "sortDataList": [
+    {
+      "id": 1,
+      "sortData": "Rank (High - Low)"
+    },
+    {
+      "id": 2,
+      "sortData": "Rank (Low - High)"
+    }
+  ],
+  "zoneDataList": [
+    {
+      "id": 1,
+      "zoneData": "East"
+    },
+    {
+      "id": 2,
+      "zoneData": "North"
+    },
+    {
+      "id": 3,
+      "zoneData": "North-Central"
+    },
+    {
+      "id": 4,
+      "zoneData": "South"
+    },
+    {
+      "id": 5,
+      "zoneData": "West"
+    }
+  ],
+  "stateDtoList": [
+    {
+      "id": 21,
+      "stateData": "Maharashtra"
+    }
+  ],
+  "cityDataDtoList": [
+    {
+      "id": 22,
+      "cityData": "Jaipur"
+    }
+  ]
+}

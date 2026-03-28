@@ -1,0 +1,1 @@
+enum VersionStatusEnum { initial, success, error}
